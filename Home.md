@@ -1,21 +1,21 @@
-tpm - Rust\<link rel="stylesheet" href="./static.files/noscript-5d8b3c7633ad77ba.css"\>☰[![logo](./static.files/rust-logo-151179464ae7ed46.svg)](./tpm/index.md)[![logo](./static.files/rust-logo-151179464ae7ed46.svg)](./tpm/index.md)
+tpm - Rust\<link rel="stylesheet" href="./static.files/noscript-5d8b3c7633ad77ba.css"\>☰[![logo](./static.files/rust-logo-151179464ae7ed46.svg)](./tpm/index)[![logo](./static.files/rust-logo-151179464ae7ed46.svg)](./tpm/index)
 
 [Crate tpm](#)
 ----------
 
 * Version 0.1.4
-* [All Items](all.md)
+* [All Items](all)
 
 * [Functions](#functions)
 
-[?](./help.md)
+[?](./help)
 
-[<img alt="Change settings" src="./static.files/wheel-7b819b6101059cd0.svg" height="22" width="22" />](./settings.md)
+[<img alt="Change settings" src="./static.files/wheel-7b819b6101059cd0.svg" height="22" width="22" />](./settings)
 
 Crate [tpm](#)<img alt="Copy item path" src="./static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
 ==========
 
-[source](./src/tpm/main.rs.md#1-172) · [−]
+[source](./src/tpm/main.rs#1-172) · [−]
 
 <details class="toggle top-doc" open=""><summary class="hideme">Expand description</summary>
 
@@ -186,4 +186,4 @@ projects. If you have any feedback, please let me know.
 [Functions](#functions)
 ----------
 
-* [main](fn.main.md) 🔒
+* [main](fn.main) 🔒
