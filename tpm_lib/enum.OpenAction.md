@@ -1,58 +1,4 @@
-OpenAction in tpm\_lib - Rust\<link rel="stylesheet" href="../static.files/noscript-5d8b3c7633ad77ba.css"\>☰[![logo](../static.files/rust-logo-151179464ae7ed46.svg)](../tpm_lib/index.html)[![logo](../static.files/rust-logo-151179464ae7ed46.svg)](../tpm_lib/index.html)
-
-[OpenAction](#)
-----------
-
-### [Variants](#variants) ###
-
-* [OpenInEditor](#variant.OpenInEditor)
-* [OpenInTerminal](#variant.OpenInTerminal)
-
-### [Trait Implementations](#trait-implementations) ###
-
-* [Clone](#impl-Clone-for-OpenAction)
-* [Copy](#impl-Copy-for-OpenAction)
-* [Debug](#impl-Debug-for-OpenAction)
-* [PartialEq\<OpenAction\>](#impl-PartialEq%3COpenAction%3E-for-OpenAction)
-* [StructuralPartialEq](#impl-StructuralPartialEq-for-OpenAction)
-
-### [Auto Trait Implementations](#synthetic-implementations) ###
-
-* [RefUnwindSafe](#impl-RefUnwindSafe-for-OpenAction)
-* [Send](#impl-Send-for-OpenAction)
-* [Sync](#impl-Sync-for-OpenAction)
-* [Unpin](#impl-Unpin-for-OpenAction)
-* [UnwindSafe](#impl-UnwindSafe-for-OpenAction)
-
-### [Blanket Implementations](#blanket-implementations) ###
-
-* [Any](#impl-Any-for-OpenAction)
-* [Borrow\<T\>](#impl-Borrow%3CT%3E-for-OpenAction)
-* [BorrowMut\<T\>](#impl-BorrowMut%3CT%3E-for-OpenAction)
-* [From\<T\>](#impl-From%3CT%3E-for-OpenAction)
-* [Into\<U\>](#impl-Into%3CU%3E-for-OpenAction)
-* [ToOwned](#impl-ToOwned-for-OpenAction)
-* [TryFrom\<U\>](#impl-TryFrom%3CU%3E-for-OpenAction)
-* [TryInto\<U\>](#impl-TryInto%3CU%3E-for-OpenAction)
-
-[In tpm\_lib](index.html)
-----------
-
-[?](../help.html)
-
-[<img alt="Change settings" src="../static.files/wheel-7b819b6101059cd0.svg" height="22" width="22" />](../settings.html)
-
-Enum [tpm\_lib](index.html)::[OpenAction](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#1041-1046) · [−]
-
-```
-pub enum OpenAction {
-    OpenInTerminal,
-    OpenInEditor,
-}
-```
+OpenInTerminal, OpenInEditor,}
 
 Variants[§](#variants)
 ----------
@@ -138,8 +84,7 @@ Formats the value using the given formatter. [Read more](https://doc.rust-lang.o
 
 </summary>
 
-This method tests for `self` and `other` values to be equal, and is used
-by `==`.
+This method tests for `self` and `other` values to be equal, and is usedby `==`.
 
 </details><details class="toggle method-toggle" open=""><summary>
 
@@ -149,8 +94,7 @@ by `==`.
 
 </summary>
 
-This method tests for `!=`. The default implementation is almost always
-sufficient, and should not be overridden without very good reason.
+This method tests for `!=`. The default implementation is almost alwayssufficient, and should not be overridden without very good reason.
 
 </details>
 
@@ -366,30 +310,6 @@ Performs the conversion.
 
 [source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#747)[§](#impl-TryInto%3CU%3E-for-OpenAction)
 
-### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html)\<U\> for Twhere U: [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>, ###
+### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html)\<U\> for Twhere ###
 
-</summary>
-
-<details class="toggle" open=""><summary>
-
-[§](#associatedtype.Error-1)
-
-#### type [Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html#associatedtype.Error) = \<U as [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>\>::[Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html#associatedtype.Error) ####
-
-</summary>
-
-The type returned in the event of a conversion error.
-
-</details><details class="toggle method-toggle" open=""><summary>
-
-[source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#754)[§](#method.try_into)
-
-#### fn [try\_into](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html#tymethod.try_into)(self) -\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html)\<U, \<U as [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>\>::[Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html#associatedtype.Error)\> ####
-
-</summary>
-
-Performs the conversion.
-
-</details>
-
-</details>
+</summary></details>

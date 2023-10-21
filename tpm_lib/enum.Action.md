@@ -1,60 +1,4 @@
-Action in tpm\_lib - Rust\<link rel="stylesheet" href="../static.files/noscript-5d8b3c7633ad77ba.css"\>☰[![logo](../static.files/rust-logo-151179464ae7ed46.svg)](../tpm_lib/index.html)[![logo](../static.files/rust-logo-151179464ae7ed46.svg)](../tpm_lib/index.html)
-
-[Action](#)
-----------
-
-### [Variants](#variants) ###
-
-* [Delete](#variant.Delete)
-* [Edit](#variant.Edit)
-* [Open](#variant.Open)
-
-### [Trait Implementations](#trait-implementations) ###
-
-* [Clone](#impl-Clone-for-Action)
-* [Copy](#impl-Copy-for-Action)
-* [Debug](#impl-Debug-for-Action)
-* [PartialEq\<Action\>](#impl-PartialEq%3CAction%3E-for-Action)
-* [StructuralPartialEq](#impl-StructuralPartialEq-for-Action)
-
-### [Auto Trait Implementations](#synthetic-implementations) ###
-
-* [RefUnwindSafe](#impl-RefUnwindSafe-for-Action)
-* [Send](#impl-Send-for-Action)
-* [Sync](#impl-Sync-for-Action)
-* [Unpin](#impl-Unpin-for-Action)
-* [UnwindSafe](#impl-UnwindSafe-for-Action)
-
-### [Blanket Implementations](#blanket-implementations) ###
-
-* [Any](#impl-Any-for-Action)
-* [Borrow\<T\>](#impl-Borrow%3CT%3E-for-Action)
-* [BorrowMut\<T\>](#impl-BorrowMut%3CT%3E-for-Action)
-* [From\<T\>](#impl-From%3CT%3E-for-Action)
-* [Into\<U\>](#impl-Into%3CU%3E-for-Action)
-* [ToOwned](#impl-ToOwned-for-Action)
-* [TryFrom\<U\>](#impl-TryFrom%3CU%3E-for-Action)
-* [TryInto\<U\>](#impl-TryInto%3CU%3E-for-Action)
-
-[In tpm\_lib](index.html)
-----------
-
-[?](../help.html)
-
-[<img alt="Change settings" src="../static.files/wheel-7b819b6101059cd0.svg" height="22" width="22" />](../settings.html)
-
-Enum [tpm\_lib](index.html)::[Action](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#425-429) · [−]
-
-```
-pub enum Action {
-    Open,
-    Delete,
-    Edit,
-}
-```
+Open, Delete, Edit,}
 
 Variants[§](#variants)
 ----------
@@ -140,8 +84,7 @@ Formats the value using the given formatter. [Read more](https://doc.rust-lang.o
 
 </summary>
 
-This method tests for `self` and `other` values to be equal, and is used
-by `==`.
+This method tests for `self` and `other` values to be equal, and is usedby `==`.
 
 </details><details class="toggle method-toggle" open=""><summary>
 
@@ -151,8 +94,7 @@ by `==`.
 
 </summary>
 
-This method tests for `!=`. The default implementation is almost always
-sufficient, and should not be overridden without very good reason.
+This method tests for `!=`. The default implementation is almost alwayssufficient, and should not be overridden without very good reason.
 
 </details>
 
@@ -368,30 +310,6 @@ Performs the conversion.
 
 [source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#747)[§](#impl-TryInto%3CU%3E-for-Action)
 
-### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html)\<U\> for Twhere U: [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>, ###
+### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html)\<U\> for Twhere ###
 
-</summary>
-
-<details class="toggle" open=""><summary>
-
-[§](#associatedtype.Error-1)
-
-#### type [Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html#associatedtype.Error) = \<U as [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>\>::[Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html#associatedtype.Error) ####
-
-</summary>
-
-The type returned in the event of a conversion error.
-
-</details><details class="toggle method-toggle" open=""><summary>
-
-[source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#754)[§](#method.try_into)
-
-#### fn [try\_into](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html#tymethod.try_into)(self) -\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html)\<U, \<U as [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>\>::[Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html#associatedtype.Error)\> ####
-
-</summary>
-
-Performs the conversion.
-
-</details>
-
-</details>
+</summary></details>

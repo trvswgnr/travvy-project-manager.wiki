@@ -1,64 +1,4 @@
-DynErr in tpm\_lib - Rust\<link rel="stylesheet" href="../static.files/noscript-5d8b3c7633ad77ba.css"\>☰[![logo](../static.files/rust-logo-151179464ae7ed46.svg)](../tpm_lib/index.html)[![logo](../static.files/rust-logo-151179464ae7ed46.svg)](../tpm_lib/index.html)
-
-[DynErr](#)
-----------
-
-### [Variants](#variants) ###
-
-* [Io](#variant.Io)
-* [Serde](#variant.Serde)
-* [Std](#variant.Std)
-* [String](#variant.String)
-
-### [Trait Implementations](#trait-implementations) ###
-
-* [Display](#impl-Display-for-DynErr)
-* [From\<&str\>](#impl-From%3C%26str%3E-for-DynErr)
-* [From\<Box\<dyn Error, Global\>\>](#impl-From%3CBox%3Cdyn+Error,+Global%3E%3E-for-DynErr)
-* [From\<Error\>](#impl-From%3CError%3E-for-DynErr)
-* [From\<Error\>](#impl-From%3CError%3E-for-DynErr-1)
-* [From\<OsString\>](#impl-From%3COsString%3E-for-DynErr)
-* [From\<String\>](#impl-From%3CString%3E-for-DynErr)
-
-### [Auto Trait Implementations](#synthetic-implementations) ###
-
-* [!RefUnwindSafe](#impl-RefUnwindSafe-for-DynErr)
-* [!Send](#impl-Send-for-DynErr)
-* [!Sync](#impl-Sync-for-DynErr)
-* [!UnwindSafe](#impl-UnwindSafe-for-DynErr)
-* [Unpin](#impl-Unpin-for-DynErr)
-
-### [Blanket Implementations](#blanket-implementations) ###
-
-* [Any](#impl-Any-for-DynErr)
-* [Borrow\<T\>](#impl-Borrow%3CT%3E-for-DynErr)
-* [BorrowMut\<T\>](#impl-BorrowMut%3CT%3E-for-DynErr)
-* [From\<T\>](#impl-From%3CT%3E-for-DynErr)
-* [Into\<U\>](#impl-Into%3CU%3E-for-DynErr)
-* [ToString](#impl-ToString-for-DynErr)
-* [TryFrom\<U\>](#impl-TryFrom%3CU%3E-for-DynErr)
-* [TryInto\<U\>](#impl-TryInto%3CU%3E-for-DynErr)
-
-[In tpm\_lib](index.html)
-----------
-
-[?](../help.html)
-
-[<img alt="Change settings" src="../static.files/wheel-7b819b6101059cd0.svg" height="22" width="22" />](../settings.html)
-
-Enum [tpm\_lib](index.html)::[DynErr](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#370-375) · [−]
-
-```
-pub enum DynErr {
-    String(String),
-    Io(Error),
-    Serde(Error),
-    Std(Box<dyn Error>),
-}
-```
+String([String](https://doc.rust-lang.org/nightly/alloc/string/struct.String.html)), Io([Error](https://doc.rust-lang.org/nightly/std/io/error/struct.Error.html)), Serde([Error](https://docs.rs/serde_json/1.0.107/serde_json/error/struct.Error.html)), Std([Box](https://doc.rust-lang.org/nightly/alloc/boxed/struct.Box.html)\<dyn [Error](https://doc.rust-lang.org/nightly/core/error/trait.Error.html)\>),}
 
 Variants[§](#variants)
 ----------
@@ -406,30 +346,6 @@ Performs the conversion.
 
 [source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#747)[§](#impl-TryInto%3CU%3E-for-DynErr)
 
-### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html)\<U\> for Twhere U: [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>, ###
+### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html)\<U\> for Twhere ###
 
-</summary>
-
-<details class="toggle" open=""><summary>
-
-[§](#associatedtype.Error-1)
-
-#### type [Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html#associatedtype.Error) = \<U as [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>\>::[Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html#associatedtype.Error) ####
-
-</summary>
-
-The type returned in the event of a conversion error.
-
-</details><details class="toggle method-toggle" open=""><summary>
-
-[source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#754)[§](#method.try_into)
-
-#### fn [try\_into](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html#tymethod.try_into)(self) -\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html)\<U, \<U as [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>\>::[Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html#associatedtype.Error)\> ####
-
-</summary>
-
-Performs the conversion.
-
-</details>
-
-</details>
+</summary></details>

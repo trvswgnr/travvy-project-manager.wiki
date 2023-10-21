@@ -1,49 +1,4 @@
-Dialogue in tpm\_lib - Rust\<link rel="stylesheet" href="../static.files/noscript-5d8b3c7633ad77ba.css"\>☰[![logo](../static.files/rust-logo-151179464ae7ed46.svg)](../tpm_lib/index.html)[![logo](../static.files/rust-logo-151179464ae7ed46.svg)](../tpm_lib/index.html)
-
-[Dialogue](#)
-----------
-
-### [Variants](#variants) ###
-
-* [MultiSelect](#variant.MultiSelect)
-* [Select](#variant.Select)
-
-### [Auto Trait Implementations](#synthetic-implementations) ###
-
-* [!RefUnwindSafe](#impl-RefUnwindSafe-for-Dialogue%3C'a%3E)
-* [!Send](#impl-Send-for-Dialogue%3C'a%3E)
-* [!Sync](#impl-Sync-for-Dialogue%3C'a%3E)
-* [!UnwindSafe](#impl-UnwindSafe-for-Dialogue%3C'a%3E)
-* [Unpin](#impl-Unpin-for-Dialogue%3C'a%3E)
-
-### [Blanket Implementations](#blanket-implementations) ###
-
-* [Any](#impl-Any-for-Dialogue%3C'a%3E)
-* [Borrow\<T\>](#impl-Borrow%3CT%3E-for-Dialogue%3C'a%3E)
-* [BorrowMut\<T\>](#impl-BorrowMut%3CT%3E-for-Dialogue%3C'a%3E)
-* [From\<T\>](#impl-From%3CT%3E-for-Dialogue%3C'a%3E)
-* [Into\<U\>](#impl-Into%3CU%3E-for-Dialogue%3C'a%3E)
-* [TryFrom\<U\>](#impl-TryFrom%3CU%3E-for-Dialogue%3C'a%3E)
-* [TryInto\<U\>](#impl-TryInto%3CU%3E-for-Dialogue%3C'a%3E)
-
-[In tpm\_lib](index.html)
-----------
-
-[?](../help.html)
-
-[<img alt="Change settings" src="../static.files/wheel-7b819b6101059cd0.svg" height="22" width="22" />](../settings.html)
-
-Enum [tpm\_lib](index.html)::[Dialogue](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#764-769) · [−]
-
-```
-pub enum Dialogue<'a> {
-    Select(Select<'a>),
-    MultiSelect(MultiSelect<'a>),
-}
-```
+Select(Select\<'a\>), MultiSelect(MultiSelect\<'a\>),}
 
 Variants[§](#variants)
 ----------
@@ -218,30 +173,6 @@ Performs the conversion.
 
 [source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#747)[§](#impl-TryInto%3CU%3E-for-Dialogue%3C'a%3E)
 
-### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html)\<U\> for Twhere U: [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>, ###
+### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html)\<U\> for Twhere ###
 
-</summary>
-
-<details class="toggle" open=""><summary>
-
-[§](#associatedtype.Error-1)
-
-#### type [Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html#associatedtype.Error) = \<U as [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>\>::[Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html#associatedtype.Error) ####
-
-</summary>
-
-The type returned in the event of a conversion error.
-
-</details><details class="toggle method-toggle" open=""><summary>
-
-[source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#754)[§](#method.try_into)
-
-#### fn [try\_into](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html#tymethod.try_into)(self) -\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html)\<U, \<U as [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>\>::[Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html#associatedtype.Error)\> ####
-
-</summary>
-
-Performs the conversion.
-
-</details>
-
-</details>
+</summary></details>
