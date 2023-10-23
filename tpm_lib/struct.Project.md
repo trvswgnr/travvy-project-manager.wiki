@@ -1,8 +1,110 @@
-\_\_D: [Deserializer](https://docs.rs/serde/1.0.188/serde/de/trait.Deserializer.html)\<'de\>,
+[?](../help.html)
+
+[<img alt="Change settings" src="../static.files/wheel-7b819b6101059cd0.svg" height="22" width="22" />](../settings.html)
+
+Struct [tpm\_lib](index.html)::[Project](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
+==========
+
+[source](../src/tpm_lib/lib.rs.html#772-776) · [−]
+
+```
+pub struct Project { /* private fields */ }
+```
+
+Trait Implementations[§](#trait-implementations)
+----------
+
+<details class="toggle implementors-toggle" open=""><summary>
+
+[source](../src/tpm_lib/lib.rs.html#771)[§](#impl-Clone-for-Project)
+
+### impl [Clone](https://doc.rust-lang.org/nightly/core/clone/trait.Clone.html) for [Project](struct.Project.html) ###
+
+</summary>
+
+<details class="toggle method-toggle" open=""><summary>
+
+[source](../src/tpm_lib/lib.rs.html#771)[§](#method.clone)
+
+#### fn [clone](https://doc.rust-lang.org/nightly/core/clone/trait.Clone.html#tymethod.clone)(&self) -\> [Project](struct.Project.html) ####
+
+</summary>
+
+Returns a copy of the value. [Read more](https://doc.rust-lang.org/nightly/core/clone/trait.Clone.html#tymethod.clone)
+
+</details><details open="" class="toggle method-toggle"><summary>
+
+1.0.0 · [source](https://doc.rust-lang.org/nightly/src/core/clone.rs.html#169)[§](#method.clone_from)
+
+#### fn [clone\_from](https://doc.rust-lang.org/nightly/core/clone/trait.Clone.html#method.clone_from)(&mut self, source: [&Self](https://doc.rust-lang.org/nightly/std/primitive.reference.html)) ####
+
+</summary>
+
+Performs copy-assignment from `source`. [Read more](https://doc.rust-lang.org/nightly/core/clone/trait.Clone.html#method.clone_from)
+
+</details>
+
+</details><details class="toggle implementors-toggle" open=""><summary>
+
+[source](../src/tpm_lib/lib.rs.html#771)[§](#impl-Debug-for-Project)
+
+### impl [Debug](https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html) for [Project](struct.Project.html) ###
+
+</summary>
+
+<details class="toggle method-toggle" open=""><summary>
+
+[source](../src/tpm_lib/lib.rs.html#771)[§](#method.fmt-1)
+
+#### fn [fmt](https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html#tymethod.fmt)(&self, f: &mut [Formatter](https://doc.rust-lang.org/nightly/core/fmt/struct.Formatter.html)\<'\_\>) -\> [Result](https://doc.rust-lang.org/nightly/core/fmt/type.Result.html) ####
+
+</summary>
+
+Formats the value using the given formatter. [Read more](https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html#tymethod.fmt)
+
+</details>
+
+</details><details class="toggle implementors-toggle" open=""><summary>
+
+[source](../src/tpm_lib/lib.rs.html#771)[§](#impl-Default-for-Project)
+
+### impl [Default](https://doc.rust-lang.org/nightly/core/default/trait.Default.html) for [Project](struct.Project.html) ###
+
+</summary>
+
+<details open="" class="toggle method-toggle"><summary>
+
+[source](../src/tpm_lib/lib.rs.html#771)[§](#method.default)
+
+#### fn [default](https://doc.rust-lang.org/nightly/core/default/trait.Default.html#tymethod.default)() -\> [Project](struct.Project.html) ####
+
+</summary>
+
+Returns the “default value” for a type. [Read more](https://doc.rust-lang.org/nightly/core/default/trait.Default.html#tymethod.default)
+
+</details>
+
+</details><details open="" class="toggle implementors-toggle"><summary>
+
+[source](../src/tpm_lib/lib.rs.html#771)[§](#impl-Deserialize%3C'de%3E-for-Project)
+
+### impl\<'de\> [Deserialize](https://docs.rs/serde/1.0.188/serde/de/trait.Deserialize.html)\<'de\> for [Project](struct.Project.html) ###
+
+</summary>
+
+<details open="" class="toggle method-toggle"><summary>
+
+[source](../src/tpm_lib/lib.rs.html#771)[§](#method.deserialize)
+
+#### fn [deserialize](https://docs.rs/serde/1.0.188/serde/de/trait.Deserialize.html#tymethod.deserialize)\<\_\_D\>(\_\_deserializer: \_\_D) -\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html)\<Self, \_\_D::[Error](https://docs.rs/serde/1.0.188/serde/de/trait.Deserializer.html#associatedtype.Error)\>where \_\_D: [Deserializer](https://docs.rs/serde/1.0.188/serde/de/trait.Deserializer.html)\<'de\>, ####
+
+</summary>
 
 Deserialize this value from the given Serde deserializer. [Read more](https://docs.rs/serde/1.0.188/serde/de/trait.Deserialize.html#tymethod.deserialize)
 
-<details class="toggle implementors-toggle" open=""><summary>
+</details>
+
+</details><details class="toggle implementors-toggle" open=""><summary>
 
 [source](../src/tpm_lib/lib.rs.html#786-790)[§](#impl-Display-for-Project)
 
@@ -22,7 +124,7 @@ Formats the value using the given formatter. [Read more](https://doc.rust-lang.o
 
 </details>
 
-</details><details class="toggle implementors-toggle" open=""><summary>
+</details><details open="" class="toggle implementors-toggle"><summary>
 
 [source](../src/tpm_lib/lib.rs.html#771)[§](#impl-Hash-for-Project)
 
@@ -30,7 +132,7 @@ Formats the value using the given formatter. [Read more](https://doc.rust-lang.o
 
 </summary>
 
-<details class="toggle method-toggle" open=""><summary>
+<details open="" class="toggle method-toggle"><summary>
 
 [source](../src/tpm_lib/lib.rs.html#771)[§](#method.hash)
 
@@ -52,7 +154,7 @@ Feeds a slice of this type into the given [`Hasher`](https://doc.rust-lang.org/n
 
 </details>
 
-</details><details class="toggle implementors-toggle" open=""><summary>
+</details><details open="" class="toggle implementors-toggle"><summary>
 
 [source](../src/tpm_lib/lib.rs.html#771)[§](#impl-PartialEq%3CProject%3E-for-Project)
 
@@ -68,9 +170,10 @@ Feeds a slice of this type into the given [`Hasher`](https://doc.rust-lang.org/n
 
 </summary>
 
-This method tests for `self` and `other` values to be equal, and is usedby `==`.
+This method tests for `self` and `other` values to be equal, and is used
+by `==`.
 
-</details><details class="toggle method-toggle" open=""><summary>
+</details><details open="" class="toggle method-toggle"><summary>
 
 1.0.0 · [source](https://doc.rust-lang.org/nightly/src/core/cmp.rs.html#231)[§](#method.ne)
 
@@ -78,7 +181,8 @@ This method tests for `self` and `other` values to be equal, and is usedby `==`.
 
 </summary>
 
-This method tests for `!=`. The default implementation is almost alwayssufficient, and should not be overridden without very good reason.
+This method tests for `!=`. The default implementation is almost always
+sufficient, and should not be overridden without very good reason.
 
 </details>
 
@@ -190,7 +294,7 @@ Immutably borrows from an owned value. [Read more](https://doc.rust-lang.org/nig
 
 </summary>
 
-<details class="toggle method-toggle" open=""><summary>
+<details open="" class="toggle method-toggle"><summary>
 
 [source](https://doc.rust-lang.org/nightly/src/core/borrow.rs.html#217)[§](#method.borrow_mut)
 
@@ -250,7 +354,7 @@ Returns the argument unchanged.
 
 </summary>
 
-<details class="toggle method-toggle" open=""><summary>
+<details open="" class="toggle method-toggle"><summary>
 
 [source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#715)[§](#method.into)
 
@@ -332,7 +436,7 @@ Converts the given value to a `String`. [Read more](https://doc.rust-lang.org/ni
 
 </summary>
 
-<details class="toggle" open=""><summary>
+<details open="" class="toggle"><summary>
 
 [§](#associatedtype.Error)
 
@@ -362,7 +466,7 @@ Performs the conversion.
 
 </summary>
 
-<details class="toggle" open=""><summary>
+<details open="" class="toggle"><summary>
 
 [§](#associatedtype.Error-1)
 
@@ -388,4 +492,4 @@ Performs the conversion.
 
 [source](https://docs.rs/serde/1.0.188/src/serde/de/mod.rs.html#608)[§](#impl-DeserializeOwned-for-Project)
 
-### impl\<T\> [DeserializeOwned](https://docs.rs/serde/1.0.188/serde/de/trait.DeserializeOwned.html) for Twhere ###
+### impl\<T\> [DeserializeOwned](https://docs.rs/serde/1.0.188/serde/de/trait.DeserializeOwned.html) for Twhere T: for\<'de\> [Deserialize](https://docs.rs/serde/1.0.188/serde/de/trait.Deserialize.html)\<'de\>, ###

@@ -1,4 +1,18 @@
-Select(Select\<'a\>), MultiSelect(MultiSelect\<'a\>),}
+[?](../help.html)
+
+[<img alt="Change settings" src="../static.files/wheel-7b819b6101059cd0.svg" height="22" width="22" />](../settings.html)
+
+Enum [tpm\_lib](index.html)::[Dialogue](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
+==========
+
+[source](../src/tpm_lib/lib.rs.html#764-769) · [−]
+
+```
+pub enum Dialogue<'a> {
+    Select(Select<'a>),
+    MultiSelect(MultiSelect<'a>),
+}
+```
 
 Variants[§](#variants)
 ----------
@@ -147,7 +161,7 @@ That is, this conversion is whatever the implementation of`[From](https://doc.ru
 
 </summary>
 
-<details class="toggle" open=""><summary>
+<details open="" class="toggle"><summary>
 
 [§](#associatedtype.Error)
 
@@ -157,7 +171,7 @@ That is, this conversion is whatever the implementation of`[From](https://doc.ru
 
 The type returned in the event of a conversion error.
 
-</details><details class="toggle method-toggle" open=""><summary>
+</details><details open="" class="toggle method-toggle"><summary>
 
 [source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#769)[§](#method.try_from)
 
@@ -173,6 +187,30 @@ Performs the conversion.
 
 [source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#747)[§](#impl-TryInto%3CU%3E-for-Dialogue%3C'a%3E)
 
-### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html)\<U\> for Twhere ###
+### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html)\<U\> for Twhere U: [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>, ###
 
-</summary></details>
+</summary>
+
+<details open="" class="toggle"><summary>
+
+[§](#associatedtype.Error-1)
+
+#### type [Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html#associatedtype.Error) = \<U as [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>\>::[Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html#associatedtype.Error) ####
+
+</summary>
+
+The type returned in the event of a conversion error.
+
+</details><details class="toggle method-toggle" open=""><summary>
+
+[source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#754)[§](#method.try_into)
+
+#### fn [try\_into](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html#tymethod.try_into)(self) -\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html)\<U, \<U as [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>\>::[Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html#associatedtype.Error)\> ####
+
+</summary>
+
+Performs the conversion.
+
+</details>
+
+</details>

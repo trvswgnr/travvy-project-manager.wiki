@@ -1,4 +1,19 @@
-Open, Delete, Edit,}
+[?](../help.html)
+
+[<img alt="Change settings" src="../static.files/wheel-7b819b6101059cd0.svg" height="22" width="22" />](../settings.html)
+
+Enum [tpm\_lib](index.html)::[Action](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
+==========
+
+[source](../src/tpm_lib/lib.rs.html#425-429) · [−]
+
+```
+pub enum Action {
+    Open,
+    Delete,
+    Edit,
+}
+```
 
 Variants[§](#variants)
 ----------
@@ -18,7 +33,7 @@ Variants[§](#variants)
 Trait Implementations[§](#trait-implementations)
 ----------
 
-<details class="toggle implementors-toggle" open=""><summary>
+<details open="" class="toggle implementors-toggle"><summary>
 
 [source](../src/tpm_lib/lib.rs.html#424)[§](#impl-Clone-for-Action)
 
@@ -36,7 +51,7 @@ Trait Implementations[§](#trait-implementations)
 
 Returns a copy of the value. [Read more](https://doc.rust-lang.org/nightly/core/clone/trait.Clone.html#tymethod.clone)
 
-</details><details class="toggle method-toggle" open=""><summary>
+</details><details open="" class="toggle method-toggle"><summary>
 
 1.0.0 · [source](https://doc.rust-lang.org/nightly/src/core/clone.rs.html#169)[§](#method.clone_from)
 
@@ -48,7 +63,7 @@ Performs copy-assignment from `source`. [Read more](https://doc.rust-lang.org/ni
 
 </details>
 
-</details><details class="toggle implementors-toggle" open=""><summary>
+</details><details open="" class="toggle implementors-toggle"><summary>
 
 [source](../src/tpm_lib/lib.rs.html#424)[§](#impl-Debug-for-Action)
 
@@ -68,7 +83,7 @@ Formats the value using the given formatter. [Read more](https://doc.rust-lang.o
 
 </details>
 
-</details><details class="toggle implementors-toggle" open=""><summary>
+</details><details open="" class="toggle implementors-toggle"><summary>
 
 [source](../src/tpm_lib/lib.rs.html#424)[§](#impl-PartialEq%3CAction%3E-for-Action)
 
@@ -84,7 +99,8 @@ Formats the value using the given formatter. [Read more](https://doc.rust-lang.o
 
 </summary>
 
-This method tests for `self` and `other` values to be equal, and is usedby `==`.
+This method tests for `self` and `other` values to be equal, and is used
+by `==`.
 
 </details><details class="toggle method-toggle" open=""><summary>
 
@@ -94,7 +110,8 @@ This method tests for `self` and `other` values to be equal, and is usedby `==`.
 
 </summary>
 
-This method tests for `!=`. The default implementation is almost alwayssufficient, and should not be overridden without very good reason.
+This method tests for `!=`. The default implementation is almost always
+sufficient, and should not be overridden without very good reason.
 
 </details>
 
@@ -142,7 +159,7 @@ Blanket Implementations[§](#blanket-implementations)
 
 </summary>
 
-<details class="toggle method-toggle" open=""><summary>
+<details open="" class="toggle method-toggle"><summary>
 
 [source](https://doc.rust-lang.org/nightly/src/core/any.rs.html#136)[§](#method.type_id)
 
@@ -182,7 +199,7 @@ Immutably borrows from an owned value. [Read more](https://doc.rust-lang.org/nig
 
 </summary>
 
-<details class="toggle method-toggle" open=""><summary>
+<details open="" class="toggle method-toggle"><summary>
 
 [source](https://doc.rust-lang.org/nightly/src/core/borrow.rs.html#217)[§](#method.borrow_mut)
 
@@ -202,7 +219,7 @@ Mutably borrows from an owned value. [Read more](https://doc.rust-lang.org/night
 
 </summary>
 
-<details class="toggle method-toggle" open=""><summary>
+<details open="" class="toggle method-toggle"><summary>
 
 [source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#725)[§](#method.from)
 
@@ -264,7 +281,7 @@ The resulting type after obtaining ownership.
 
 Creates owned data from borrowed data, usually by cloning. [Read more](https://doc.rust-lang.org/nightly/alloc/borrow/trait.ToOwned.html#tymethod.to_owned)
 
-</details><details class="toggle method-toggle" open=""><summary>
+</details><details open="" class="toggle method-toggle"><summary>
 
 [source](https://doc.rust-lang.org/nightly/src/alloc/borrow.rs.html#91)[§](#method.clone_into)
 
@@ -284,7 +301,7 @@ Uses borrowed data to replace owned data, usually by cloning. [Read more](https:
 
 </summary>
 
-<details class="toggle" open=""><summary>
+<details open="" class="toggle"><summary>
 
 [§](#associatedtype.Error)
 
@@ -294,7 +311,7 @@ Uses borrowed data to replace owned data, usually by cloning. [Read more](https:
 
 The type returned in the event of a conversion error.
 
-</details><details class="toggle method-toggle" open=""><summary>
+</details><details open="" class="toggle method-toggle"><summary>
 
 [source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#769)[§](#method.try_from)
 
@@ -310,6 +327,30 @@ Performs the conversion.
 
 [source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#747)[§](#impl-TryInto%3CU%3E-for-Action)
 
-### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html)\<U\> for Twhere ###
+### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html)\<U\> for Twhere U: [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>, ###
 
-</summary></details>
+</summary>
+
+<details class="toggle" open=""><summary>
+
+[§](#associatedtype.Error-1)
+
+#### type [Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html#associatedtype.Error) = \<U as [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>\>::[Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html#associatedtype.Error) ####
+
+</summary>
+
+The type returned in the event of a conversion error.
+
+</details><details open="" class="toggle method-toggle"><summary>
+
+[source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#754)[§](#method.try_into)
+
+#### fn [try\_into](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html#tymethod.try_into)(self) -\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html)\<U, \<U as [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html)\<T\>\>::[Error](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html#associatedtype.Error)\> ####
+
+</summary>
+
+Performs the conversion.
+
+</details>
+
+</details>
