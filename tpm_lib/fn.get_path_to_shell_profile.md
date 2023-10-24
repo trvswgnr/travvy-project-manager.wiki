@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[get\_path\_to\_shell\_profile](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#449-456) · [−]
-
-```
-pub fn get_path_to_shell_profile(shell: &str) -> PathBuf
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a class="fn" href="#">get_path_to_shell_profile</a><button title="Copy item path to clipboard" id="copy-path"><img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19"></button></h1><span class="out-of-band"><a href="../src/tpm_lib/lib.rs.html#449-456" class="src">source</a> · <button id="toggle-all-docs" title="collapse all docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn get_path_to_shell_profile(shell: &amp;<a class="primitive" href="https://doc.rust-lang.org/nightly/std/primitive.str.html">str</a>) -&gt; <a href="https://doc.rust-lang.org/nightly/std/path/struct.PathBuf.html" class="struct" title="struct std::path::PathBuf">PathBuf</a></code></pre>

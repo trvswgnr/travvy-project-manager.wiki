@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[exit\_with](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#542-557) · [−]
-
-```
-pub fn exit_with(result: Result<&str, DynErr>) -> !
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a class="fn" href="#">exit_with</a><button title="Copy item path to clipboard" id="copy-path"><img src="../static.files/clipboard-7571035ce49a181d.svg" width="19" alt="Copy item path" height="18"></button></h1><span class="out-of-band"><a href="../src/tpm_lib/lib.rs.html#542-557" class="src">source</a> · <button id="toggle-all-docs" title="collapse all docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn exit_with(result: <a class="enum" href="https://doc.rust-lang.org/nightly/core/result/enum.Result.html" title="enum core::result::Result">Result</a>&lt;&amp;<a href="https://doc.rust-lang.org/nightly/std/primitive.str.html" class="primitive">str</a>, <a title="enum tpm_lib::DynErr" href="enum.DynErr.html" class="enum">DynErr</a>&gt;) -&gt; <a class="primitive" href="https://doc.rust-lang.org/nightly/std/primitive.never.html">!</a></code></pre>

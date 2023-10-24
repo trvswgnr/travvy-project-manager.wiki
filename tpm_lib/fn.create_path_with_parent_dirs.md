@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[create\_path\_with\_parent\_dirs](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#653-664) · [−]
-
-```
-pub fn create_path_with_parent_dirs(path: &str) -> PathBuf
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a class="fn" href="#">create_path_with_parent_dirs</a><button id="copy-path" title="Copy item path to clipboard"><img alt="Copy item path" height="18" src="../static.files/clipboard-7571035ce49a181d.svg" width="19"></button></h1><span class="out-of-band"><a class="src" href="../src/tpm_lib/lib.rs.html#653-664">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn create_path_with_parent_dirs(path: &amp;<a href="https://doc.rust-lang.org/nightly/std/primitive.str.html" class="primitive">str</a>) -&gt; <a class="struct" href="https://doc.rust-lang.org/nightly/std/path/struct.PathBuf.html" title="struct std::path::PathBuf">PathBuf</a></code></pre>

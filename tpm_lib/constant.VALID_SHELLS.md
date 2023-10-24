@@ -1,8 +1,1 @@
-Constant [tpm\_lib](index.html)::[VALID\_SHELLS](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#357) · [−]
-
-```
-pub const VALID_SHELLS: [&str; 2];
-```
+<div class="main-heading"><h1>Constant <a href="index.html">tpm_lib</a>::<wbr><a class="constant" href="#">VALID_SHELLS</a><button title="Copy item path to clipboard" id="copy-path"><img src="../static.files/clipboard-7571035ce49a181d.svg" alt="Copy item path" width="19" height="18"></button></h1><span class="out-of-band"><a class="src" href="../src/tpm_lib/lib.rs.html#357">source</a> · <button id="toggle-all-docs" title="collapse all docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub const VALID_SHELLS: [&amp;<a class="primitive" href="https://doc.rust-lang.org/nightly/std/primitive.str.html">str</a>; <a href="https://doc.rust-lang.org/nightly/std/primitive.array.html" class="primitive">2</a>];</code></pre>

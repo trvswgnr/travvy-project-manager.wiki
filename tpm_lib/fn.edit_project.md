@@ -1,14 +1,2 @@
-Function [tpm\_lib](index.html)::[edit\_project](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#1021-1038) · [−]
-
-```
-pub fn edit_project(name: &str)
-```
-
-<details class="toggle top-doc" open=""><summary class="hideme">Expand description</summary>
-
-Shows an interface for editing a project and saves the changes.
-
-</details>
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a class="fn" href="#">edit_project</a><button title="Copy item path to clipboard" id="copy-path"><img height="18" src="../static.files/clipboard-7571035ce49a181d.svg" alt="Copy item path" width="19"></button></h1><span class="out-of-band"><a href="../src/tpm_lib/lib.rs.html#1021-1038" class="src">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn edit_project(name: &amp;<a href="https://doc.rust-lang.org/nightly/std/primitive.str.html" class="primitive">str</a>)</code></pre><details open="" class="toggle top-doc"><summary class="hideme"><span>Expand description</span></summary><div class="docblock"><p>Shows an interface for editing a project and saves the changes.</p>
+</div></details>

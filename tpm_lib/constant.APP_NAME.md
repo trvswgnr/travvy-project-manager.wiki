@@ -1,14 +1,2 @@
-Constant [tpm\_lib](index.html)::[APP\_NAME](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#356) · [−]
-
-```
-pub const APP_NAME: &str = "tpm";
-```
-
-<details open="" class="toggle top-doc"><summary class="hideme">Expand description</summary>
-
-the app name, used everywhere
-
-</details>
+<div class="main-heading"><h1>Constant <a href="index.html">tpm_lib</a>::<wbr><a href="#" class="constant">APP_NAME</a><button id="copy-path" title="Copy item path to clipboard"><img height="18" src="../static.files/clipboard-7571035ce49a181d.svg" alt="Copy item path" width="19"></button></h1><span class="out-of-band"><a href="../src/tpm_lib/lib.rs.html#356" class="src">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub const APP_NAME: &amp;<a class="primitive" href="https://doc.rust-lang.org/nightly/std/primitive.str.html">str</a> = "tpm";</code></pre><details open="" class="toggle top-doc"><summary class="hideme"><span>Expand description</span></summary><div class="docblock"><p>the app name, used everywhere</p>
+</div></details>

@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[handler](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#236-331) · [−]
-
-```
-pub fn handler(matches: &ArgMatches)
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a href="#" class="fn">handler</a><button title="Copy item path to clipboard" id="copy-path"><img src="../static.files/clipboard-7571035ce49a181d.svg" width="19" height="18" alt="Copy item path"></button></h1><span class="out-of-band"><a class="src" href="../src/tpm_lib/lib.rs.html#236-331">source</a> · <button id="toggle-all-docs" title="collapse all docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn handler(matches: &amp;ArgMatches)</code></pre>

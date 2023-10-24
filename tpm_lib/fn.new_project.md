@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[new\_project](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#607-651) · [−]
-
-```
-pub fn new_project(name: &str, path: &str)
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a class="fn" href="#">new_project</a><button id="copy-path" title="Copy item path to clipboard"><img src="../static.files/clipboard-7571035ce49a181d.svg" height="18" alt="Copy item path" width="19"></button></h1><span class="out-of-band"><a href="../src/tpm_lib/lib.rs.html#607-651" class="src">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn new_project(name: &amp;<a class="primitive" href="https://doc.rust-lang.org/nightly/std/primitive.str.html">str</a>, path: &amp;<a href="https://doc.rust-lang.org/nightly/std/primitive.str.html" class="primitive">str</a>)</code></pre>

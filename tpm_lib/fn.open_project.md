@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[open\_project](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#1048-1069) · [−]
-
-```
-pub fn open_project(name: &str, open_action: OpenAction, replace_editor: bool)
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a class="fn" href="#">open_project</a><button id="copy-path" title="Copy item path to clipboard"><img height="18" width="19" alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg"></button></h1><span class="out-of-band"><a class="src" href="../src/tpm_lib/lib.rs.html#1048-1069">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn open_project(name: &amp;<a class="primitive" href="https://doc.rust-lang.org/nightly/std/primitive.str.html">str</a>, open_action: <a href="enum.OpenAction.html" title="enum tpm_lib::OpenAction" class="enum">OpenAction</a>, replace_editor: <a href="https://doc.rust-lang.org/nightly/std/primitive.bool.html" class="primitive">bool</a>)</code></pre>

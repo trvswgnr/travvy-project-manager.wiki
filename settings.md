@@ -1,6 +1,1 @@
-Rustdoc settings
-==========
-
-[Back](javascript:void(0))
-
-&lt;section&gt;You need to enable JavaScript be able to update your settings.&lt;/section&gt;
+<div class="main-heading"><h1>Rustdoc settings</h1><span class="out-of-band"><a onclick="history.back();" id="back" href="javascript:void(0)">Back</a></span></div><noscript>&lt;section&gt;You need to enable JavaScript be able to update your settings.&lt;/section&gt;</noscript><script src="./static.files/settings-74424d7eec62a23e.js" defer=""></script>

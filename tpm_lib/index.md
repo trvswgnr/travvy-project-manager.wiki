@@ -1,171 +1,46 @@
-Crate [tpm\_lib](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#1-1128) · [−]
-
-<details open="" class="toggle top-doc"><summary class="hideme">Expand description</summary>
-
-[Travvy’s Project Manager Library (`tpm_lib`)](#travvys-project-manager-library-tpm_lib)
-----------
-
-`tpm_lib` serves as the core library for Travvy’s Project Manager (`tpm`),
+<div class="main-heading"><h1>Crate <a href="#" class="mod">tpm_lib</a><button id="copy-path" title="Copy item path to clipboard"><img src="../static.files/clipboard-7571035ce49a181d.svg" width="19" alt="Copy item path" height="18"></button></h1><span class="out-of-band"><a href="../src/tpm_lib/lib.rs.html#1-1128" class="src">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><details class="toggle top-doc" open=""><summary class="hideme"><span>Expand description</span></summary><div class="docblock"><h2 id="travvys-project-manager-library-tpm_lib"><a href="#travvys-project-manager-library-tpm_lib">Travvy’s Project Manager Library (<code>tpm_lib</code>)</a></h2>
+<p><code>tpm_lib</code> serves as the core library for Travvy’s Project Manager (<code>tpm</code>),
 a command-line utility designed to streamline project management tasks such
-as opening, creating, listing, editing, and deleting project entries.
-
-This library provides abstractions and utility functions to facilitate user
-interaction and data manipulation.
-
-### [Primary Entities](#primary-entities) ###
-
-* [`Project`](struct.Project.html): Represents a single project with attributes like name and path.
-* [`Action`](enum.Action.html): Enumerates the different actions that can be performed on projects.
-* [`DynErr`](enum.DynErr.html): Represents dynamic errors that can occur within the application.
-* [`Dialogue<'a>`](enum.Dialogue.html): Abstraction for handling interactive dialogues.
-
-### [Features](#features) ###
-
-* **Interactive Mode**: A command-line interface for interactively managing projects.
-* **Project Management**: Functions for adding, editing, and deleting project entries.
-* **File Operations**: Functions for loading and saving project data from and to disk.
-
-### [Dependencies](#dependencies) ###
-
-* [clap](https://crates.io/crates/clap)- For command-line argument parsing.
-* [serde](https://crates.io/crates/serde)
-* [serde\_json](https://crates.io/crates/serde_json) - For serialization and deserialization.
-* [dialoguer](https://crates.io/crates/dialoguer) - For constructing interactive command-line interfaces.
-* [lazy\_static](https://crates.io/crates/lazy_static) - For lazily-evaluated statics.
-
-### [Usage](#usage) ###
-
-This library is primarily intended to be used by the `tpm` binary, but it
+as opening, creating, listing, editing, and deleting project entries.</p>
+<p>This library provides abstractions and utility functions to facilitate user
+interaction and data manipulation.</p>
+<h3 id="primary-entities"><a href="#primary-entities">Primary Entities</a></h3>
+<ul>
+<li><a href="struct.Project.html" title="struct tpm_lib::Project"><code>Project</code></a>: Represents a single project with attributes like name and path.</li>
+<li><a title="enum tpm_lib::Action" href="enum.Action.html"><code>Action</code></a>: Enumerates the different actions that can be performed on projects.</li>
+<li><a title="enum tpm_lib::DynErr" href="enum.DynErr.html"><code>DynErr</code></a>: Represents dynamic errors that can occur within the application.</li>
+<li><a title="enum tpm_lib::Dialogue" href="enum.Dialogue.html"><code>Dialogue&lt;'a&gt;</code></a>: Abstraction for handling interactive dialogues.</li>
+</ul>
+<h3 id="features"><a href="#features">Features</a></h3>
+<ul>
+<li><strong>Interactive Mode</strong>: A command-line interface for interactively managing projects.</li>
+<li><strong>Project Management</strong>: Functions for adding, editing, and deleting project entries.</li>
+<li><strong>File Operations</strong>: Functions for loading and saving project data from and to disk.</li>
+</ul>
+<h3 id="dependencies"><a href="#dependencies">Dependencies</a></h3>
+<ul>
+<li><a href="https://crates.io/crates/clap">clap</a>- For command-line argument parsing.</li>
+<li><a href="https://crates.io/crates/serde">serde</a></li>
+<li><a href="https://crates.io/crates/serde_json">serde_json</a> - For serialization and deserialization.</li>
+<li><a href="https://crates.io/crates/dialoguer">dialoguer</a> - For constructing interactive command-line interfaces.</li>
+<li><a href="https://crates.io/crates/lazy_static">lazy_static</a> - For lazily-evaluated statics.</li>
+</ul>
+<h3 id="usage"><a href="#usage">Usage</a></h3>
+<p>This library is primarily intended to be used by the <code>tpm</code> binary, but it
 exposes public interfaces that could be utilized in custom extensions or
-other binaries.
+other binaries.</p>
 
-```
-use tpm_lib::{load_projects, Action};
+<div class="example-wrap"><pre class="rust rust-example-rendered"><code><span class="kw">use </span>tpm_lib::{load_projects, Action};
 
-let projects = load_projects();
-// Custom logic here
-```
-
-For more examples and usage guidelines, refer to the[README.md](https://github.com/trvswgnr/travvy-project-manager#readme).
-
-### [Contribute](#contribute) ###
-
-For contributing guidelines, please refer to the[README.md](https://github.com/trvswgnr/travvy-project-manager#contributing).
-
-### [License](#license) ###
-
-This project is licensed under the MIT License - see the[LICENSE](https://github.com/trvswgnr/travvy-project-manager/blob/main/LICENSE)file for details.
-
-</details>
-
-[Structs](#structs)
-----------
-
-* [Project](struct.Project.html)
-
-[Enums](#enums)
-----------
-
-* [Action](enum.Action.html)
-
-* [Dialogue](enum.Dialogue.html)
-
-* [DynErr](enum.DynErr.html)
-
-* [OpenAction](enum.OpenAction.html)
-
-[Constants](#constants)
-----------
-
-* [ABOUT](constant.ABOUT.html)
-
-* [APP\_NAME](constant.APP_NAME.html)
-
-  the app name, used everywhere
-
-* [VALID\_SHELLS](constant.VALID_SHELLS.html)
-
-* [VERSION](constant.VERSION.html)
-
-* [WELCOME\_SCREEN](constant.WELCOME_SCREEN.html)
-
-[Statics](#statics)
-----------
-
-* [HOME\_INTERFACE\_VISITS](static.HOME_INTERFACE_VISITS.html)
-
-  A shared resource that tracks the number of visits to the home interface.
-
-[Functions](#functions)
-----------
-
-* [add\_project](fn.add_project.html)
-
-* [change\_directory](fn.change_directory.html)
-
-* [create\_path\_with\_parent\_dirs](fn.create_path_with_parent_dirs.html)
-
-* [delete\_project](fn.delete_project.html)
-
-* [delete\_projects](fn.delete_projects.html)
-
-* [edit\_project](fn.edit_project.html)
-
-  Shows an interface for editing a project and saves the changes.
-
-* [exit\_with](fn.exit_with.html)
-
-* [gen\_completions](fn.gen_completions.html)
-
-* [get\_config\_dir](fn.get_config_dir.html)
-
-* [get\_current\_shell](fn.get_current_shell.html)
-
-  gets the current shell from the SHELL environment variable
-
-* [get\_matches](fn.get_matches.html)
-
-  Parses command line arguments and returns a struct containing the parsed values.
-
-* [get\_path\_to\_shell\_profile](fn.get_path_to_shell_profile.html)
-
-* [get\_visits](fn.get_visits.html)
-
-* [handler](fn.handler.html)
-
-* [increment\_visits](fn.increment_visits.html)
-
-  Increments the number of visits to the home interface by one.
-
-* [load\_projects](fn.load_projects.html)
-
-* [load\_projects\_from\_disk](fn.load_projects_from_disk.html)
-
-* [new\_project](fn.new_project.html)
-
-* [open\_in\_editor](fn.open_in_editor.html)
-
-* [open\_project](fn.open_project.html)
-
-* [open\_projects\_file](fn.open_projects_file.html)
-
-* [project\_already\_exists](fn.project_already_exists.html)
-
-* [quit](fn.quit.html)
-
-* [save\_projects](fn.save_projects.html)
-
-* [select\_no\_projects\_found](fn.select_no_projects_found.html)
-
-* [show\_add\_project\_interface](fn.show_add_project_interface.html)
-
-* [show\_home\_interface](fn.show_home_interface.html)
-
-* [show\_new\_project\_interface](fn.show_new_project_interface.html)
-
-* [show\_overwrite\_project\_interface](fn.show_overwrite_project_interface.html)
-
-* [show\_select\_projects\_interface](fn.show_select_projects_interface.html)
+<span class="kw">let </span>projects = load_projects();
+<span class="comment">// Custom logic here</span></code></pre></div>
+<p>For more examples and usage guidelines, refer to the
+<a href="https://github.com/trvswgnr/travvy-project-manager#readme">README.md</a>.</p>
+<h3 id="contribute"><a href="#contribute">Contribute</a></h3>
+<p>For contributing guidelines, please refer to the
+<a href="https://github.com/trvswgnr/travvy-project-manager#contributing">README.md</a>.</p>
+<h3 id="license"><a href="#license">License</a></h3>
+<p>This project is licensed under the MIT License - see the
+<a href="https://github.com/trvswgnr/travvy-project-manager/blob/main/LICENSE">LICENSE</a>
+file for details.</p>
+</div></details><h2 id="structs" class="small-section-header"><a href="#structs">Structs</a></h2><ul class="item-table"><li><div class="item-name"><a title="struct tpm_lib::Project" href="struct.Project.html" class="struct">Project</a></div></li></ul><h2 class="small-section-header" id="enums"><a href="#enums">Enums</a></h2><ul class="item-table"><li><div class="item-name"><a class="enum" href="enum.Action.html" title="enum tpm_lib::Action">Action</a></div></li><li><div class="item-name"><a title="enum tpm_lib::Dialogue" class="enum" href="enum.Dialogue.html">Dialogue</a></div></li><li><div class="item-name"><a title="enum tpm_lib::DynErr" class="enum" href="enum.DynErr.html">DynErr</a></div></li><li><div class="item-name"><a class="enum" title="enum tpm_lib::OpenAction" href="enum.OpenAction.html">OpenAction</a></div></li></ul><h2 id="constants" class="small-section-header"><a href="#constants">Constants</a></h2><ul class="item-table"><li><div class="item-name"><a class="constant" href="constant.ABOUT.html" title="constant tpm_lib::ABOUT">ABOUT</a></div></li><li><div class="item-name"><a class="constant" href="constant.APP_NAME.html" title="constant tpm_lib::APP_NAME">APP_NAME</a></div><div class="desc docblock-short">the app name, used everywhere</div></li><li><div class="item-name"><a class="constant" title="constant tpm_lib::VALID_SHELLS" href="constant.VALID_SHELLS.html">VALID_SHELLS</a></div></li><li><div class="item-name"><a class="constant" href="constant.VERSION.html" title="constant tpm_lib::VERSION">VERSION</a></div></li><li><div class="item-name"><a title="constant tpm_lib::WELCOME_SCREEN" class="constant" href="constant.WELCOME_SCREEN.html">WELCOME_SCREEN</a></div></li></ul><h2 class="small-section-header" id="statics"><a href="#statics">Statics</a></h2><ul class="item-table"><li><div class="item-name"><a class="static" title="static tpm_lib::HOME_INTERFACE_VISITS" href="static.HOME_INTERFACE_VISITS.html">HOME_INTERFACE_VISITS</a></div><div class="desc docblock-short">A shared resource that tracks the number of visits to the home interface.</div></li></ul><h2 id="functions" class="small-section-header"><a href="#functions">Functions</a></h2><ul class="item-table"><li><div class="item-name"><a title="fn tpm_lib::add_project" href="fn.add_project.html" class="fn">add_project</a></div></li><li><div class="item-name"><a class="fn" href="fn.change_directory.html" title="fn tpm_lib::change_directory">change_directory</a></div></li><li><div class="item-name"><a class="fn" title="fn tpm_lib::create_path_with_parent_dirs" href="fn.create_path_with_parent_dirs.html">create_path_with_parent_dirs</a></div></li><li><div class="item-name"><a href="fn.delete_project.html" class="fn" title="fn tpm_lib::delete_project">delete_project</a></div></li><li><div class="item-name"><a class="fn" href="fn.delete_projects.html" title="fn tpm_lib::delete_projects">delete_projects</a></div></li><li><div class="item-name"><a class="fn" title="fn tpm_lib::edit_project" href="fn.edit_project.html">edit_project</a></div><div class="desc docblock-short">Shows an interface for editing a project and saves the changes.</div></li><li><div class="item-name"><a class="fn" href="fn.exit_with.html" title="fn tpm_lib::exit_with">exit_with</a></div></li><li><div class="item-name"><a class="fn" title="fn tpm_lib::gen_completions" href="fn.gen_completions.html">gen_completions</a></div></li><li><div class="item-name"><a href="fn.get_config_dir.html" class="fn" title="fn tpm_lib::get_config_dir">get_config_dir</a></div></li><li><div class="item-name"><a title="fn tpm_lib::get_current_shell" class="fn" href="fn.get_current_shell.html">get_current_shell</a></div><div class="desc docblock-short">gets the current shell from the SHELL environment variable</div></li><li><div class="item-name"><a title="fn tpm_lib::get_matches" class="fn" href="fn.get_matches.html">get_matches</a></div><div class="desc docblock-short">Parses command line arguments and returns a struct containing the parsed values.</div></li><li><div class="item-name"><a class="fn" href="fn.get_path_to_shell_profile.html" title="fn tpm_lib::get_path_to_shell_profile">get_path_to_shell_profile</a></div></li><li><div class="item-name"><a class="fn" href="fn.get_visits.html" title="fn tpm_lib::get_visits">get_visits</a></div></li><li><div class="item-name"><a title="fn tpm_lib::handler" href="fn.handler.html" class="fn">handler</a></div></li><li><div class="item-name"><a href="fn.increment_visits.html" title="fn tpm_lib::increment_visits" class="fn">increment_visits</a></div><div class="desc docblock-short">Increments the number of visits to the home interface by one.</div></li><li><div class="item-name"><a class="fn" title="fn tpm_lib::load_projects" href="fn.load_projects.html">load_projects</a></div></li><li><div class="item-name"><a class="fn" href="fn.load_projects_from_disk.html" title="fn tpm_lib::load_projects_from_disk">load_projects_from_disk</a></div></li><li><div class="item-name"><a class="fn" href="fn.new_project.html" title="fn tpm_lib::new_project">new_project</a></div></li><li><div class="item-name"><a class="fn" title="fn tpm_lib::open_in_editor" href="fn.open_in_editor.html">open_in_editor</a></div></li><li><div class="item-name"><a title="fn tpm_lib::open_project" class="fn" href="fn.open_project.html">open_project</a></div></li><li><div class="item-name"><a class="fn" href="fn.open_projects_file.html" title="fn tpm_lib::open_projects_file">open_projects_file</a></div></li><li><div class="item-name"><a class="fn" title="fn tpm_lib::project_already_exists" href="fn.project_already_exists.html">project_already_exists</a></div></li><li><div class="item-name"><a class="fn" href="fn.quit.html" title="fn tpm_lib::quit">quit</a></div></li><li><div class="item-name"><a class="fn" title="fn tpm_lib::save_projects" href="fn.save_projects.html">save_projects</a></div></li><li><div class="item-name"><a href="fn.select_no_projects_found.html" class="fn" title="fn tpm_lib::select_no_projects_found">select_no_projects_found</a></div></li><li><div class="item-name"><a class="fn" href="fn.show_add_project_interface.html" title="fn tpm_lib::show_add_project_interface">show_add_project_interface</a></div></li><li><div class="item-name"><a href="fn.show_home_interface.html" title="fn tpm_lib::show_home_interface" class="fn">show_home_interface</a></div></li><li><div class="item-name"><a href="fn.show_new_project_interface.html" title="fn tpm_lib::show_new_project_interface" class="fn">show_new_project_interface</a></div></li><li><div class="item-name"><a title="fn tpm_lib::show_overwrite_project_interface" class="fn" href="fn.show_overwrite_project_interface.html">show_overwrite_project_interface</a></div></li><li><div class="item-name"><a href="fn.show_select_projects_interface.html" title="fn tpm_lib::show_select_projects_interface" class="fn">show_select_projects_interface</a></div></li></ul>

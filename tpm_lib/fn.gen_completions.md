@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[gen\_completions](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#458-540) · [−]
-
-```
-pub fn gen_completions(shell: &str)
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a class="fn" href="#">gen_completions</a><button id="copy-path" title="Copy item path to clipboard"><img width="19" height="18" src="../static.files/clipboard-7571035ce49a181d.svg" alt="Copy item path"></button></h1><span class="out-of-band"><a href="../src/tpm_lib/lib.rs.html#458-540" class="src">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn gen_completions(shell: &amp;<a href="https://doc.rust-lang.org/nightly/std/primitive.str.html" class="primitive">str</a>)</code></pre>

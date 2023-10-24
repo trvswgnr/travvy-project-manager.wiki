@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[select\_no\_projects\_found](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#710-721) · [−]
-
-```
-pub fn select_no_projects_found()
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a class="fn" href="#">select_no_projects_found</a><button id="copy-path" title="Copy item path to clipboard"><img width="19" alt="Copy item path" height="18" src="../static.files/clipboard-7571035ce49a181d.svg"></button></h1><span class="out-of-band"><a href="../src/tpm_lib/lib.rs.html#710-721" class="src">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn select_no_projects_found()</code></pre>

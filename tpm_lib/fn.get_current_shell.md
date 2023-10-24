@@ -1,16 +1,3 @@
-Function [tpm\_lib](index.html)::[get\_current\_shell](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#434-447) · [−]
-
-```
-pub fn get_current_shell() -> String
-```
-
-<details open="" class="toggle top-doc"><summary class="hideme">Expand description</summary>
-
-gets the current shell from the SHELL environment variable
-
-if shell is not in VALID\_SHELLS, exits with an error
-
-</details>
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a class="fn" href="#">get_current_shell</a><button id="copy-path" title="Copy item path to clipboard"><img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" width="19" height="18"></button></h1><span class="out-of-band"><a class="src" href="../src/tpm_lib/lib.rs.html#434-447">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn get_current_shell() -&gt; <a class="struct" title="struct alloc::string::String" href="https://doc.rust-lang.org/nightly/alloc/string/struct.String.html">String</a></code></pre><details open="" class="toggle top-doc"><summary class="hideme"><span>Expand description</span></summary><div class="docblock"><p>gets the current shell from the SHELL environment variable</p>
+<p>if shell is not in VALID_SHELLS, exits with an error</p>
+</div></details>

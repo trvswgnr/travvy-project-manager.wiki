@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[change\_directory](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#1071-1082) · [−]
-
-```
-pub fn change_directory(new_dir: &str) -> Result<()>
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a href="#" class="fn">change_directory</a><button title="Copy item path to clipboard" id="copy-path"><img height="18" width="19" src="../static.files/clipboard-7571035ce49a181d.svg" alt="Copy item path"></button></h1><span class="out-of-band"><a href="../src/tpm_lib/lib.rs.html#1071-1082" class="src">source</a> · <button id="toggle-all-docs" title="collapse all docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn change_directory(new_dir: &amp;<a href="https://doc.rust-lang.org/nightly/std/primitive.str.html" class="primitive">str</a>) -&gt; <a class="type" title="type std::io::error::Result" href="https://doc.rust-lang.org/nightly/std/io/error/type.Result.html">Result</a>&lt;<a class="primitive" href="https://doc.rust-lang.org/nightly/std/primitive.unit.html">()</a>&gt;</code></pre>

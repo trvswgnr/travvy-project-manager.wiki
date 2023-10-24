@@ -1,14 +1,2 @@
-Static [tpm\_lib](index.html)::[HOME\_INTERFACE\_VISITS](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#93) · [−]
-
-```
-pub static mut HOME_INTERFACE_VISITS: Mutex<usize>
-```
-
-<details open="" class="toggle top-doc"><summary class="hideme">Expand description</summary>
-
-A shared resource that tracks the number of visits to the home interface.
-
-</details>
+<div class="main-heading"><h1>Static <a href="index.html">tpm_lib</a>::<wbr><a href="#" class="static">HOME_INTERFACE_VISITS</a><button id="copy-path" title="Copy item path to clipboard"><img width="19" height="18" alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg"></button></h1><span class="out-of-band"><a class="src" href="../src/tpm_lib/lib.rs.html#93">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub static mut HOME_INTERFACE_VISITS: <a title="struct std::sync::mutex::Mutex" href="https://doc.rust-lang.org/nightly/std/sync/mutex/struct.Mutex.html" class="struct">Mutex</a>&lt;<a href="https://doc.rust-lang.org/nightly/std/primitive.usize.html" class="primitive">usize</a>&gt;</code></pre><details class="toggle top-doc" open=""><summary class="hideme"><span>Expand description</span></summary><div class="docblock"><p>A shared resource that tracks the number of visits to the home interface.</p>
+</div></details>

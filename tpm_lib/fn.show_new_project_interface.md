@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[show\_new\_project\_interface](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#559-605) · [−]
-
-```
-pub fn show_new_project_interface()
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a class="fn" href="#">show_new_project_interface</a><button id="copy-path" title="Copy item path to clipboard"><img height="18" alt="Copy item path" width="19" src="../static.files/clipboard-7571035ce49a181d.svg"></button></h1><span class="out-of-band"><a class="src" href="../src/tpm_lib/lib.rs.html#559-605">source</a> · <button id="toggle-all-docs" title="collapse all docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn show_new_project_interface()</code></pre>

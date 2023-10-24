@@ -1,8 +1,1 @@
-Function [tpm](index)::[main](#)<img alt="Copy item path" src="./static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](./src/tpm/main.rs#168-172) · [−]
-
-```
-pub(crate) fn main()
-```
+<div class="main-heading"><h1>Function <a href="index">tpm</a>::<wbr><a href="#" class="fn">main</a><button id="copy-path" title="Copy item path to clipboard"><img alt="Copy item path" height="18" width="19" src="./static.files/clipboard-7571035ce49a181d.svg"></button></h1><span class="out-of-band"><a href="./src/tpm/main.rs#168-172" class="src">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub(crate) fn main()</code></pre>

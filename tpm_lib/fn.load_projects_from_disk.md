@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[load\_projects\_from\_disk](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#792-801) · [−]
-
-```
-pub fn load_projects_from_disk() -> Vec<Project>
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a class="fn" href="#">load_projects_from_disk</a><button title="Copy item path to clipboard" id="copy-path"><img height="18" src="../static.files/clipboard-7571035ce49a181d.svg" alt="Copy item path" width="19"></button></h1><span class="out-of-band"><a href="../src/tpm_lib/lib.rs.html#792-801" class="src">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn load_projects_from_disk() -&gt; <a href="https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html" class="struct" title="struct alloc::vec::Vec">Vec</a>&lt;<a class="struct" title="struct tpm_lib::Project" href="struct.Project.html">Project</a>&gt;</code></pre>

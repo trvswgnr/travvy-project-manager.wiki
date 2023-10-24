@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[get\_config\_dir](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#1097-1113) · [−]
-
-```
-pub fn get_config_dir() -> PathBuf
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a class="fn" href="#">get_config_dir</a><button id="copy-path" title="Copy item path to clipboard"><img width="19" height="18" src="../static.files/clipboard-7571035ce49a181d.svg" alt="Copy item path"></button></h1><span class="out-of-band"><a class="src" href="../src/tpm_lib/lib.rs.html#1097-1113">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn get_config_dir() -&gt; <a href="https://doc.rust-lang.org/nightly/std/path/struct.PathBuf.html" class="struct" title="struct std::path::PathBuf">PathBuf</a></code></pre>

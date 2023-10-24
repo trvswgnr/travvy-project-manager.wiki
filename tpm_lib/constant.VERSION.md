@@ -1,8 +1,1 @@
-Constant [tpm\_lib](index.html)::[VERSION](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#358) · [−]
-
-```
-pub const VERSION: &str = env!("CARGO_PKG_VERSION");
-```
+<div class="main-heading"><h1>Constant <a href="index.html">tpm_lib</a>::<wbr><a href="#" class="constant">VERSION</a><button id="copy-path" title="Copy item path to clipboard"><img width="19" src="../static.files/clipboard-7571035ce49a181d.svg" alt="Copy item path" height="18"></button></h1><span class="out-of-band"><a href="../src/tpm_lib/lib.rs.html#358" class="src">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub const VERSION: &amp;<a href="https://doc.rust-lang.org/nightly/std/primitive.str.html" class="primitive">str</a> = env!("CARGO_PKG_VERSION");</code></pre>

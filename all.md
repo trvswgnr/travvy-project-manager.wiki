@@ -1,6 +1,1 @@
-List of all items
-==========
-
-### Functions ###
-
-* [main](fn.main)
+<h1>List of all items</h1><h3 id="functions">Functions</h3><ul class="all-items"><li><a href="fn.main">main</a></li></ul>

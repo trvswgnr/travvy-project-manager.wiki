@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[delete\_projects](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#1003-1018) · [−]
-
-```
-pub fn delete_projects(names: &[&str], also_delete_dir: bool)
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a href="#" class="fn">delete_projects</a><button title="Copy item path to clipboard" id="copy-path"><img width="19" alt="Copy item path" height="18" src="../static.files/clipboard-7571035ce49a181d.svg"></button></h1><span class="out-of-band"><a class="src" href="../src/tpm_lib/lib.rs.html#1003-1018">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn delete_projects(names: &amp;[&amp;<a href="https://doc.rust-lang.org/nightly/std/primitive.str.html" class="primitive">str</a>], also_delete_dir: <a href="https://doc.rust-lang.org/nightly/std/primitive.bool.html" class="primitive">bool</a>)</code></pre>

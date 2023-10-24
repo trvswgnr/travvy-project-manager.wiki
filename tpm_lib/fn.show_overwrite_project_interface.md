@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[show\_overwrite\_project\_interface](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#849-880) · [−]
-
-```
-pub fn show_overwrite_project_interface(project: &Project)
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a class="fn" href="#">show_overwrite_project_interface</a><button id="copy-path" title="Copy item path to clipboard"><img src="../static.files/clipboard-7571035ce49a181d.svg" width="19" height="18" alt="Copy item path"></button></h1><span class="out-of-band"><a href="../src/tpm_lib/lib.rs.html#849-880" class="src">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn show_overwrite_project_interface(project: &amp;<a title="struct tpm_lib::Project" class="struct" href="struct.Project.html">Project</a>)</code></pre>

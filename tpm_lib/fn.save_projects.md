@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[save\_projects](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#808-822) · [−]
-
-```
-pub fn save_projects(projects: &[Project])
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a href="#" class="fn">save_projects</a><button id="copy-path" title="Copy item path to clipboard"><img width="19" height="18" alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg"></button></h1><span class="out-of-band"><a class="src" href="../src/tpm_lib/lib.rs.html#808-822">source</a> · <button id="toggle-all-docs" title="collapse all docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn save_projects(projects: &amp;[<a href="struct.Project.html" class="struct" title="struct tpm_lib::Project">Project</a>])</code></pre>

@@ -1,8 +1,1 @@
-Function [tpm\_lib](index.html)::[open\_in\_editor](#)<img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" height="18" width="19" />
-==========
-
-[source](../src/tpm_lib/lib.rs.html#1084-1095) · [−]
-
-```
-pub fn open_in_editor(path: &str, replace_editor: bool) -> Result<()>
-```
+<div class="main-heading"><h1>Function <a href="index.html">tpm_lib</a>::<wbr><a href="#" class="fn">open_in_editor</a><button title="Copy item path to clipboard" id="copy-path"><img alt="Copy item path" src="../static.files/clipboard-7571035ce49a181d.svg" width="19" height="18"></button></h1><span class="out-of-band"><a class="src" href="../src/tpm_lib/lib.rs.html#1084-1095">source</a> · <button title="collapse all docs" id="toggle-all-docs">[<span>−</span>]</button></span></div><pre class="rust item-decl"><code>pub fn open_in_editor(path: &amp;<a class="primitive" href="https://doc.rust-lang.org/nightly/std/primitive.str.html">str</a>, replace_editor: <a class="primitive" href="https://doc.rust-lang.org/nightly/std/primitive.bool.html">bool</a>) -&gt; <a class="type" href="https://doc.rust-lang.org/nightly/std/io/error/type.Result.html" title="type std::io::error::Result">Result</a>&lt;<a href="https://doc.rust-lang.org/nightly/std/primitive.unit.html" class="primitive">()</a>&gt;</code></pre>
